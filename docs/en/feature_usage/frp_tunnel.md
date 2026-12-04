@@ -1,63 +1,62 @@
 # FRP NAT Traversal
 
-FRP can expose local One-KVM services to the public internet so you can access the KVM console remotely. One-KVM includes a built-in FRPC extension that can connect to an FRPS server from the web UI using either a quick form or a full TOML config.
+frp is provided as a plugin and can expose local One-KVM services to the internet for remote access. Install the frp plugin under **Settings → Plugins** first.
 
-`frpc` must be installed on the system and the extension page must show it as "Available". Prepare the FRPS server address, server port, token, and remote port in advance. You can use a self-hosted FRPS server or a third-party FRP provider.
-
-![FRP extension page](../../zh/feature_usage/images/frp_tunnel-overview.png)
+Prepare the FRPS address, port, token, and remote port. You can use a self-hosted FRPS or a third-party FRP provider.
 
 ## Configuration
 
+Open **Settings → Extensions → Remote Access → frp**.
+
+![frp configuration](../../zh/feature_usage/images/frp_tunnel-config.png)
+
 | Item | Description | Example/Default |
 | --- | --- | --- |
-| Auto start | Start FRPC automatically after system boot | Off |
-| Proxy type | FRP proxy protocol. TCP is commonly used for web access | `TCP` |
+| Auto start | Start frpc automatically after boot | Off |
+| Configuration mode | Quick configuration or full TOML | Quick |
+| Proxy type | TCP, UDP, HTTP, HTTPS, STCP, SUDP, or XTCP | `TCP` |
 | Proxy name | Name of this proxy entry | `onekvm` |
-| Server address | FRPS server domain or IP, without `http://` or `https://` | `frp.example.com` |
+| Server address | FRPS domain or IP, without `http://` or `https://` | `frp.example.com` |
 | Server port | FRPS listening port | `7000` |
 | Token | Token configured on the FRPS server | - |
-| Local address | Local One-KVM service address | `127.0.0.1` |
+| Local IP | Local One-KVM service address | `127.0.0.1` |
 | Local port | One-KVM web port, usually 8080 | `8080` |
-| Remote port | Public port exposed by FRPS | `58007` |
-| TLS | Enable when supported by the FRPS server | Off |
+| Remote port | Public port for TCP/UDP | `58007` |
+| Custom domain | Used by HTTP/HTTPS | - |
+| Secret key | Used by STCP/SUDP/XTCP | - |
+| TLS | Enable when supported by FRPS | On |
 
-## Quick Config
+## Quick Configuration
 
-Quick config is suitable for common TCP port mapping. Open **Settings -> Extensions -> Remote Access -> FRPC NAT Traversal**, select **Quick Config**, and enter the server and port information.
+Quick configuration is suitable for common port mappings. Open **Settings → Extensions → Remote Access → frp**, choose **Quick configuration**, and fill in the server details.
 
-To expose the One-KVM web UI, usually keep:
+To expose the One-KVM web UI, keep:
 
-- Local address: `127.0.0.1`
+- Local IP: `127.0.0.1`
 - Local port: `8080`
 - Proxy type: `TCP`
 
-After filling in the form, click **Save**, then **Start**.
+Click **Save**, then **Start**.
 
-![FRP quick config](../../zh/feature_usage/images/frp_tunnel-quick-config.png)
+## Full Configuration
 
-## Full Config
+For advanced frp features or provider-exported configurations, switch to **Full TOML** and paste `frpc.toml`.
 
-For advanced FRP usage, or when using a config exported by a third-party provider, switch to **Full Config** and paste the `frpc.toml` content directly.
-
-Full config uses the TOML content in the text area as the FRPC startup config. This is suitable for multiple proxies, TLS, custom transports, and provider-specific templates.
-
-![FRP full config](../../zh/feature_usage/images/frp_tunnel-full-config.png)
+The TOML content is used as the frpc startup configuration, supporting multiple proxies, TLS, custom transports, and provider templates.
 
 ## Logs
 
-After startup, expand **View Logs** to check the connection status. In a normal startup, the logs should show login to the server, proxy registration, and proxy startup messages.
-
-![FRP logs](../../zh/feature_usage/images/frp_tunnel-logs.png)
+Expand **View logs** after starting to confirm login, proxy registration, and proxy startup.
 
 ## Remote Access
 
-After startup succeeds, access it externally with:
+After startup, access it at:
 
 ```text
 http://server-address:remote-port
 ```
 
-If One-KVM is configured with HTTPS, or the provider gives you an HTTPS endpoint, use `https://` according to the actual endpoint.
+Use `https://` when One-KVM HTTPS or the provider's HTTPS endpoint is configured.
 
-!!! warning "Security Recommendation"
-    FRP exposes One-KVM to the public internet. Use a strong password and avoid using common ports that are easy to scan.
+!!! warning "Security"
+    frp exposes One-KVM to the internet. Use a strong password and avoid common, easily scanned remote ports.

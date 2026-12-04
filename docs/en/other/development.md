@@ -31,8 +31,6 @@ One-KVM is a lightweight IP-KVM solution written in Rust, with a Vue 3 + TypeScr
 | ONE_KVM_FRONTEND_DIR | src/web/static_files.rs | Overrides embedded `web/dist` assets with an external frontend static directory. Empty, inaccessible, or path-traversal results fall back to embedded assets. | Accessible frontend build directory |
 | ONE_KVM_UPDATE_BASE_URL | src/update/mod.rs | Base URL for online-upgrade manifests and artifacts; if unset or empty, uses `https://update.one-kvm.cn`. | URL string |
 | ONE_KVM_UPDATE_CURRENT_VERSION | src/update/mod.rs | Overrides the current version used by the online-upgrade comparison; mainly for tests or custom packaging. | Non-empty version string |
-| OPENAI_API_KEY | src/computer_use/manager.rs | OpenAI API key for Computer Use Agent. The environment variable has higher priority than the key saved in the web UI. | Non-empty API key |
-| ONE_KVM_OPENAI_BASE_URL | src/computer_use/manager.rs | Overrides the OpenAI endpoint for Computer Use Agent. The environment variable has higher priority than the web UI configuration. | OpenAI Responses or Chat Completions compatible endpoint URL |
 | ONE_KVM_V4L2M2M_ALLOW | libs/hwcodec/cpp/common/platform/linux/linux.cpp | Amlogic platforms skip V4L2 M2M probing by default to avoid hangs caused by some kernel defects; setting this variable allows probing. | Non-empty and not `0` enables probing |
 | RUSTDESK_HWCODEC_NVENC_GPU | libs/hwcodec/src/ffmpeg_ram/encode.rs | Selects the NVENC GPU index; if unset or invalid, uses `-1`. | Integer |
 | ONE_KVM_TTYD_PATH | src/extensions/software_windows.rs | Overrides the ttyd executable path on Windows; used only by the ttyd extension. | Non-empty path |

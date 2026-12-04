@@ -98,8 +98,6 @@ mofeng@debian-dev:~/code/One-KVM$
 | ONE_KVM_FRONTEND_DIR | src/web/static_files.rs | 使用外部前端静态资源目录覆盖内嵌 `web/dist`。路径为空、不可访问或越界时回退到内嵌资源。 | 可访问的前端构建目录 |
 | ONE_KVM_UPDATE_BASE_URL | src/update/mod.rs | 在线升级清单与制品的基础地址；未设置或空串时使用 `https://update.one-kvm.cn`。 | URL 字符串 |
 | ONE_KVM_UPDATE_CURRENT_VERSION | src/update/mod.rs | 覆盖在线升级模块用于比较的当前版本；主要用于测试或特殊打包场景。 | 非空版本号字符串 |
-| OPENAI_API_KEY | src/computer_use/manager.rs | Computer Use Agent 的 OpenAI API Key。环境变量优先级高于网页配置保存的 Key。 | 非空 API Key |
-| ONE_KVM_OPENAI_BASE_URL | src/computer_use/manager.rs | 覆盖 Computer Use Agent 的 OpenAI 接口地址；环境变量优先级高于网页配置。 | OpenAI Responses 或 Chat Completions 兼容接口 URL |
 | ONE_KVM_V4L2M2M_ALLOW | libs/hwcodec/cpp/common/platform/linux/linux.cpp | 晶晨平台默认跳过 V4L2 M2M 探测，避免部分内核缺陷导致程序卡死；设置后允许继续探测。 | 非空且不为 `0` 即允许探测 |
 | RUSTDESK_HWCODEC_NVENC_GPU | libs/hwcodec/src/ffmpeg_ram/encode.rs | 指定 NVENC GPU 编号；未设置或解析失败时使用 `-1`。 | 整数 |
 | ONE_KVM_TTYD_PATH | src/extensions/software_windows.rs | Windows 下覆盖 ttyd 可执行文件路径；仅 ttyd 扩展使用。 | 非空路径 |

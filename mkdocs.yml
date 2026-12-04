@@ -181,13 +181,14 @@ plugins:
             "USB 外设": "USB Peripherals"
             "已适配硬件整合包": "Supported Hardware Integrated Images"
             "斐讯 N1": "Phicomm N1"
+            "其他镜像": "Other Images"
             "FRP 内网穿透": "FRP NAT Traversal"
             "RTSP 视频流": "RTSP Streaming"
             "EasyTier 异地组网": "EasyTier Mesh"
             "RustDesk 远程控制": "RustDesk Remote Control"
             "VNC 远程": "VNC Remote"
             "USB 动态配置": "Dynamic USB Configuration"
-            "CUA AI 操作": "CUA AI Operation"
+            "MCP 服务": "MCP Service"
             "2FA 双重身份验证": "2FA Two-Factor Authentication"
             "周边套件与开发": "Accessories & Development"
             "周边套件": "Accessories"
@@ -233,7 +234,7 @@ nav:
               - "FRP 内网穿透": feature_usage/frp_tunnel.md
               - "EasyTier 异地组网": feature_usage/easytier_mesh.md
           - "其他":
-              - "CUA AI 操作": feature_usage/computer_use_agent.md
+              - "MCP 服务": feature_usage/mcp.md
               - "USB 动态配置": feature_usage/usb_dynamic.md
       - "已适配硬件整合包":
           - "玩客云": integration/onecloud.md
@@ -241,6 +242,7 @@ nav:
           - "OEC/OECT": integration/oec-turbo.md
           - "斐讯 N1": integration/n1.md
           - "虚拟机": integration/virtualmachine.md
+          - "其他镜像": integration/others.md
       - "其他":
           - "开发指南": other/development.md
           - "更新日志": other/changelog.md

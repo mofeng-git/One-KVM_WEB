@@ -1,6 +1,62 @@
 OneCloud Pro / Octopus Planet uses an S912 octa-core CPU with 2 GB of RAM and 8 GB of internal storage. It provides one Gigabit Ethernet port, two USB 2.0 ports, a TF card slot, and HDMI output.
 
-Docker and DEB package deployments are available and relatively easy to set up. To use the integrated image, [sponsor](../other/thanks.md) the author and contact them to obtain it.
+### OneCloud Pro
+
+1. **Prepare the SD card**: Write the One-KVM integrated image to an SD card, then insert the card into the OneCloud Pro card slot.
+2. **Boot from the SD card**: When flashing from the factory system for the first time, hold the Reset button and connect power. Release Reset when the OneCloud logo disappears. For subsequent flashes, simply connect power to boot the system from the SD card automatically.
+3. **Install the system to eMMC**: After the system boots successfully from the SD card, sign in through HDMI, the serial console, or SSH and run `openwrt-install-amlogic`. Select the model that matches the board revision: `201` for V1.1 or `213` for V1.2.
+
+If you need to reflash the device later, write the new image to an SD card. After inserting the card and powering on, the device boots from the SD card first.
+
+## Usage Notes
+
+**Hardware connections**
+
+1. Plug the USB HDMI capture card into the standard USB port next to the Ethernet port, then connect the capture card to the target machine's HDMI output with an HDMI cable.
+2. Plug one end of the USB male-to-male cable into the USB OTG port next to the QR code and the other end into a USB port on the target machine.
+3. Make sure all connections are secure, then connect Ethernet and power.
+
+!!! warning "Hardware safety warning"
+
+    To avoid potential risks, such as the target device failing to boot or recognize devices, and in very rare cases hardware damage, we strongly recommend taking one of the following safety measures before using a USB male-to-male cable:
+
+    Option 1: Cut or remove the red 5V power wire (VCC) in the USB cable, leaving only the data wires (D+/D−) and ground (GND), to prevent back-powering.
+
+    Option 2: Insert a USB hub with an independent power switch in the USB link and make sure its power switch is off when connecting.
+
+    Some low-power devices may be back-powered through the USB OTG port from the KVM device when main power is not connected. This can put the device into an abnormal state, and it may still fail to boot normally even after main power is connected later.
+
+    **Unless you clearly understand the consequences, use the protections above to keep devices safe.**
+
+**HDMI terminal**
+
+The HDMI terminal displays the device IP address and software version.
+
+**SSH remote login**
+
+SSH is enabled by default on OpenWrt. The initial username and password are `root` / `1234`. Change the default password as soon as possible.
+
+**OpenWrt web login**
+
+OpenWrt provides its web UI on port 8081 by default. The default account is the same as SSH: `root` / `1234`. Change the default password as soon as possible.
+
+**Wi-Fi**
+
+Connect to a wireless network under **Network → Wireless** in the OpenWrt web UI.
+
+**Changing the MAC address**
+
+The current image persists the wired interface MAC address in `/etc/one-kvm-image/eth0.mac`. Sign in over SSH and run:
+
+```bash
+mkdir -p /etc/one-kvm-image
+echo '02:11:22:33:44:55' | tee /etc/one-kvm-image/eth0.mac
+reboot
+```
+
+To use a different MAC address, replace `02:11:22:33:44:55` in the example.
+
+# Legacy Notes
 
 ## Integrated Image Overview
 

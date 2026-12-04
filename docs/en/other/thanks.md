@@ -1,19 +1,3 @@
-## Paid Sponsorship Plan
-
-To keep the project sustainable and help cover device and service costs, this project offers a paid
-sponsorship plan on a trial basis.
-
-**What paid sponsors receive:**
-
-1. Access to all paid images
-2. Additional technical support
-3. Public acknowledgement (docs/GitHub)
-
-**To become a sponsor:**
-
-1. Sponsorship of 20 RMB or more
-
-
 ## Sponsorship
 
 If One-KVM helps you, consider supporting the project so development and maintenance can continue.

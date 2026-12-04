@@ -1,8 +1,17 @@
 # EasyTier 异地组网
 
-EasyTier 提供 P2P VPN 组网能力，可把 One-KVM 加入同一虚拟局域网。需要系统内已安装 `easytier-core`（扩展页面显示“可用”），准备好网络名称与网络密钥。
+EasyTier 以插件形式提供 P2P VPN 组网能力，可把 One-KVM 加入同一虚拟局域网。首次使用需在 **设置 → 插件** 安装 EasyTier 插件。
 
 ## 配置项
+
+打开 **设置 → 扩展 → 远程访问 → EasyTier 组网**。
+
+![EasyTier 配置](images/easytier_mesh-config.png)
+
+配置方式支持：
+
+- **快速配置**：填写网络名称、网络密钥、对等节点和虚拟 IP。
+- **完整 TOML**：直接粘贴 EasyTier 的完整 TOML 配置，适合高级组网场景。
 
 | 项目 | 说明 | 示例 |
 | --- | --- | --- |
@@ -20,15 +29,13 @@ EasyTier 提供 P2P VPN 组网能力，可把 One-KVM 加入同一虚拟局域�
 
 <button type="button" class="md-button md-button--primary" data-public-config="easytier">查看 EasyTier 公共节点配置</button>
 
-![easytier_mesh-2026-01-28-00-41-29](images/easytier_mesh-2026-01-28-00-41-29.png)
-
 ## 配置步骤
 
-1. 打开 设置 → 扩展 → 远程访问 → EasyTier
-2. 填写网络名称、密钥、对等节点（可选；可使用上方公共节点）
-3. 虚拟 IP 留空表示自动分配，手动填写需带网段
-4. 点击 **保存**，再点击 **启动**
+1. 在 **设置 → 插件** 安装 EasyTier 插件。
+2. 打开 **设置 → 扩展 → 远程访问 → EasyTier 组网**。
+3. 选择快速配置或完整 TOML。
+4. 填写网络名称、密钥、对等节点（可选；可使用上方公共节点）。
+5. 虚拟 IP 留空表示自动分配，手动填写需带网段。
+6. 点击 **保存**，再点击 **启动**。
 
-![easytier_mesh-2026-01-28-00-44-18](images/easytier_mesh-2026-01-28-00-44-18.png)
-
-![easytier_mesh-2026-01-28-00-44-48](images/easytier_mesh-2026-01-28-00-44-48.png)
+运行状态和日志可在插件卡片中查看。

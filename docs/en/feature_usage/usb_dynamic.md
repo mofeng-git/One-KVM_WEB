@@ -1,31 +1,48 @@
 # Dynamic USB Configuration
 
-One-KVM uses a **USB OTG Gadget** to enumerate a composite USB device to the target (keyboard, mice, consumer/multimedia keys, and optionally **virtual media / MSD**). These options apply only when the **HID backend** is **USB OTG**; they do not apply to **CH9329** serial HID or when HID is **disabled**.
+One-KVM uses a **USB OTG Gadget** to enumerate a composite USB device to the target, including keyboard, mouse, consumer keys, USB microphone, USB network, and virtual media (MSD). Configure it under **Settings → System → HID**.
 
-## Configuration
+This page applies to **USB OTG** and **CH9329 + OTG**. Pure **CH9329** provides keyboard/mouse only; **Bluetooth HID** provides classic Bluetooth keyboard/mouse only.
 
-Under **Settings → Hardware → HID**, when the backend is USB OTG:
+## Driver and Device
 
-- **OTG HID functions**: Toggle the capabilities exposed to the host. Before saving, at least one of **keyboard**, **relative mouse**, **absolute mouse**, or **multimedia (consumer) keyboard** must be enabled (**MSD alone** without any HID function is not allowed):
-  - **Relative mouse**: classic relative movement (HID boot mouse style)
-  - **Absolute mouse**: absolute positioning (tablet/touch-style usage)
-  - **Keyboard**: standard HID keyboard
-  - **Multimedia keyboard**: Consumer Control (volume, play/pause, etc.)
-  - **Keyboard status LEDs**: sync Caps/Num/Scroll with the host; when **keyboard** is on, enabling this **adds one more endpoint**
-  - **Virtual media (MSD)**: exposes USB mass storage to the target; **uses 2 endpoints**
-- **Maximum endpoints**: **5**, **6**, or **Unlimited** — a software budget aligned with your UDC hardware. The UI shows **current endpoint usage** (estimated). Saving is blocked if the selection exceeds the limit. Some low-endpoint controllers may map to a more conservative default when config is loaded. Whether a given layout works in practice still depends on hardware limits—for example Allwinner SoCs often expose 5 endpoints and Amlogic 6.
-- **USB device descriptor**: VID, PID, manufacturer, product name, and serial number (serial may be left empty for auto-generation)
+![HID settings](../../zh/ui/images/settings-hid.png)
 
-![usb_dynamic-2026-01-28-00-14-21](../../zh/feature_usage/images/usb_dynamic-2026-01-28-00-14-21.png)
-![usb_dynamic-2026-01-28-00-14-39](../../zh/feature_usage/images/usb_dynamic-2026-01-28-00-14-39.png)
+- **USB OTG**: select a UDC; OTG provides keyboard/mouse and other USB functions.
+- **CH9329 + OTG**: CH9329 handles keyboard/mouse; OTG handles MSD, USB network, and USB microphone. Select the serial port, baud rate, and UDC.
+- **CH9329**: serial HID keyboard/mouse only.
+- **Bluetooth HID**: classic Bluetooth keyboard/mouse using the local adapter.
+- **Disabled**: do not send keyboard or mouse input.
+
+Click **Wiring** for connection help or the refresh button to rescan devices.
+
+## USB Functions
+
+With an OTG-based driver, combine:
+
+- **Standard keyboard**: standard HID keyboard.
+- **Consumer keyboard**: volume, play/pause, and other Consumer Control keys.
+- **Keyboard LEDs**: sync Caps/Num/Scroll and allow clicking the status indicators in the console.
+- **Relative mouse**: classic HID boot mouse movement.
+- **Absolute mouse**: absolute coordinates for Windows-style desktops.
+- **USB microphone**: browser microphone audio to the target through OTG UAC, fixed at 48 kHz stereo.
+- **Virtual media (MSD)**: expose USB storage and configure the MSD directory, Flash name, and CD-ROM name.
+- **USB network bridge**: NCM, ECM, or RNDIS with a bridge interface, connecting the target to a wired network over USB.
+
+!!! note "At least one HID function"
+    With an OTG driver, MSD alone without keyboard or mouse is not allowed. Enable at least the standard keyboard, relative mouse, or absolute mouse before saving.
+
+## Advanced Device Identity
+
+Expand **Advanced device identity** to change VID, PID, manufacturer, product name, and serial number. Leave the serial empty for auto-generation.
 
 ## Steps
 
-1. Open **Settings → Hardware → HID**
-2. Set **HID backend** to **USB OTG**
-3. Set **maximum endpoints** and enable the desired **OTG HID** toggles and **MSD** (watch the usage line)
-4. Adjust **USB device descriptor** fields if you need different USB identity strings
-5. Click **Save** to apply
+1. Open **Settings → System → HID**.
+2. Select USB OTG or CH9329 + OTG and the corresponding device.
+3. Enable the required HID, MSD, USB microphone, or USB network functions.
+4. Fill in the MSD directory, device names, network driver mode, and bridge interface as needed.
+5. Click **Save**.
 
 !!! warning "USB re-enumeration"
-    Changing OTG HID functions, MSD, or the USB descriptor will reconnect the USB device. This is expected.
+    Changing HID functions, MSD, USB network, or descriptors reconnects the USB device. If the controller cannot support the combination, the page reports failure and restores the previous configuration.

@@ -1,51 +1,55 @@
 # Onboarding
 
-When you access One-KVM for the first time, the system shows the onboarding page to help you complete the initial setup.
+The first visit runs a four-step setup wizard for the administrator account, audio/video, HID, and extensions.
 
-## Welcome
+Use the buttons or keyboard:
 
-The first step introduces the main features and the setup flow.
+- `Enter`: next
+- `Esc`: back
 
-## Setup Steps
+## 1. Account
 
-### 1. Create the Admin Account
+![Onboarding account](../../zh/ui/images/onboarding-account.png)
 
-Create the administrator account first:
+- **Username**: at least 2 characters.
+- **Password**: at least 4 characters. A strength indicator is shown.
+- **Confirm password**: enter the password again.
 
-- **Username** - The login username
-- **Password** - Set a secure password
-- **Confirm Password** - Enter the password again to confirm
+!!! tip "Password advice"
+    Use at least 8 characters with upper/lowercase letters, digits, and symbols.
 
-!!! tip "Password tips"
-    Use a strong password with at least 8 characters, including uppercase/lowercase letters, numbers, and symbols.
+## 2. Audio and Video
 
-![onboarding-2026-01-03-22-14-23](../../zh/ui/images/onboarding-2026-01-03-22-14-23.png)
+![Onboarding audio and video](../../zh/ui/images/onboarding-av.png)
 
-### 2. Audio/Video Device Setup
+- **Video device**: USB capture card, MIPI CSI, or HDMI IN.
+- **Input format**: usually Motion-JPEG; H.264/H.265 when supported.
+- **Resolution and frame rate**: choose a mode supported by the capture device.
+- **Audio device**: HDMI audio from the capture device, or no audio.
+- **Advanced encoder backend**: leave on Auto unless a specific encoder is required.
 
-- Select the video capture device
-- Select the input format from the capture device
-- Set the initial resolution and frame rate
-- Select the audio device
-- Select the encoder (optional)
+## 3. Keyboard and Mouse
 
-![onboarding-2026-01-03-22-17-55](../../zh/ui/images/onboarding-2026-01-03-22-17-55.png)
+![Onboarding HID](../../zh/ui/images/onboarding-hid.png)
 
-### 3. HID Device Setup
+Select a HID driver and configure its device:
 
-- Select the HID backend
-- Choose and configure the HID backend device and parameters
+- **USB OTG**: choose a UDC.
+- **CH9329**: choose the serial port and baud rate.
+- **CH9329 + OTG**: CH9329 handles keyboard/mouse; OTG handles virtual media, USB network, and USB audio.
+- **Bluetooth HID**: choose an adapter and device name.
+- **Disabled**: do not send keyboard or mouse input.
 
-![onboarding-2026-01-03-22-20-47](../../zh/ui/images/onboarding-2026-01-03-22-20-47.png)
+Click **Wiring** for connection help or refresh to rescan devices. Click **Use this configuration** when done.
 
-### 4. Extension Setup
+## 4. Extensions
 
-- Select extensions to start automatically
+![Onboarding extensions](../../zh/ui/images/onboarding-extensions.png)
 
-![onboarding-2026-01-03-22-22-38](../../zh/ui/images/onboarding-2026-01-03-22-22-38.png)
+Choose services to start automatically. The wizard currently offers **Web Terminal (ttyd)**. Other plugins can be installed later under **Settings → Plugins**.
 
-## Finish Setup
+## Finish
 
-After confirming everything, click "Finish". The system saves the configuration to the database, initializes hardware modules, and signs you in, then redirects to the KVM console.
+Click **Complete setup**. One-KVM saves the configuration, initializes the hardware, signs in, and opens the KVM Console.
 
-All settings take effect immediately after onboarding. To change them later, use the [Settings page](settings.md). To rerun onboarding, delete the database file and restart the service.
+All settings can be changed later on the [Settings](settings.md) page.

@@ -143,8 +143,6 @@ echo "device" > /sys/devices/platform/soc/*/usb_role/*/role
 | `ONE_KVM_FFMPEG_LOG` | `error` | FFmpeg log level, such as `error`, `warn`, `info`, `debug`, or `trace` |
 | `ONE_KVM_WEBRTC_MDNS_MODE` | `query_only` | WebRTC mDNS mode: `disabled`, `query_only`, or `query_and_gather` |
 | `ONE_KVM_UPDATE_BASE_URL` | `https://update.one-kvm.cn` | Online upgrade service base URL |
-| `OPENAI_API_KEY` | unset | OpenAI API key for Computer Use Agent; higher priority than the web UI configuration |
-| `ONE_KVM_OPENAI_BASE_URL` | web UI default | OpenAI endpoint for Computer Use Agent; higher priority than the web UI configuration |
 | `ONE_KVM_V4L2M2M_ALLOW` | unset | Amlogic platforms skip V4L2 M2M probing by default; non-empty and not `0` allows probing |
 | `LIBVA_DRIVER_NAME` | auto-detect | Manually select the VA-API driver, such as `iHD` or `i965` |
 | `LIBVA_DEVICE` | auto-scan | DRM render node used for VA-API probing, such as `/dev/dri/renderD128` |

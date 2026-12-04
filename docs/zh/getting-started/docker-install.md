@@ -122,8 +122,6 @@ echo "device" > /sys/devices/platform/soc/*/usb_role/*/role
 | `ONE_KVM_FFMPEG_LOG` | `error` | FFmpeg 日志等级，可填 `error`、`warn`、`info`、`debug`、`trace` 等 |
 | `ONE_KVM_WEBRTC_MDNS_MODE` | `query_only` | WebRTC mDNS 模式：`disabled`、`query_only`、`query_and_gather` |
 | `ONE_KVM_UPDATE_BASE_URL` | `https://update.one-kvm.cn` | 在线升级服务地址 |
-| `OPENAI_API_KEY` | 未设置 | Computer Use Agent 的 OpenAI API Key，优先级高于网页配置 |
-| `ONE_KVM_OPENAI_BASE_URL` | 网页配置默认值 | Computer Use Agent 的 OpenAI 接口地址，优先级高于网页配置 |
 | `ONE_KVM_V4L2M2M_ALLOW` | 未设置 | 晶晨平台默认跳过 V4L2 M2M 探测；设置为非空且不为 `0` 时允许探测 |
 | `LIBVA_DRIVER_NAME` | 自动探测 | 手动指定 VA-API 驱动，例如 `iHD` 或 `i965` |
 | `LIBVA_DEVICE` | 自动扫描 | 指定 VA-API 探测使用的 DRM render 节点，例如 `/dev/dri/renderD128` |

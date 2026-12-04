@@ -1,6 +1,6 @@
 # One-KVM Rust 文档
 
-One-KVM Rust 是一个 Rust 编写的轻量级 IP-KVM 解决方案，可通过网络远程管理服务器和工作站，实现 BIOS 级远程控制。
+One-KVM Rust 是一个 Rust 编写的轻量 IP-KVM 解决方案，可通过网络远程管理服务器和工作站，实现 BIOS 级远程控制。
 
 **项目目标**：提供一个开放、轻量、易用的 IPKVM 解决方案。
 
@@ -64,13 +64,13 @@ One-KVM Rust 是一个 Rust 编写的轻量级 IP-KVM 解决方案，可通过�
 
 ## 文件下载
 
-河南教育科研网镜像站：[http://mirrors.ha.edu.cn/github-release/mofeng-git/One-KVM/](http://mirrors.ha.edu.cn/github-release/mofeng-git/One-KVM/)
+河南教育科研网镜像站：[http://mirrors.ha.edu.cn/github-release/mofeng-git/One-KVM/](http://mirrors.ha.edu.cn/github-release/mofeng-git/One-KVM/) （仅提供安装包）
 
-免登录下载网盘：[https://pan.huang1111.cn/s/mxkx3T1](https://pan.huang1111.cn/s/mxkx3T1) （由 Huang1111公益计划 赞助）
+免登录下载网盘：[https://pan.huang1111.cn/s/mxkx3T1](https://pan.huang1111.cn/s/mxkx3T1) （由 Huang1111公益计划 赞助，仅提供最新镜像）
 
-百度网盘：[https://pan.baidu.com/s/166-2Y8PBF4SbHXFkGmFJYg?pwd=o9aj](https://pan.baidu.com/s/166-2Y8PBF4SbHXFkGmFJYg?pwd=o9aj)
+百度网盘：[https://pan.baidu.com/s/166-2Y8PBF4SbHXFkGmFJYg?pwd=o9aj](https://pan.baidu.com/s/166-2Y8PBF4SbHXFkGmFJYg?pwd=o9aj)（包含最新镜像和历史镜像，最全）
 
-GitHub Releases: [https://github.com/mofeng-git/One-KVM/releases](https://github.com/mofeng-git/One-KVM/releases)
+GitHub Releases: [https://github.com/mofeng-git/One-KVM/releases](https://github.com/mofeng-git/One-KVM/releases) （包含部分镜像）
 
 ## 赞助方式
 

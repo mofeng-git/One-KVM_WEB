@@ -1,16 +1,21 @@
 # Web Terminal (ttyd)
 
-Access the One-KVM device shell in the browser via ttyd. It is useful for quick log checks or maintenance commands.
+Access the One-KVM device shell in the browser through ttyd. It is useful for logs and maintenance. Ttyd is an extension and requires the `ttyd` program on the system.
 
 ## Usage
 
-`ttyd` is installed (the Extensions page shows "Available"), and you are logged in.
+1. Open **Settings → Extensions → Ttyd Web Terminal**.
+2. Confirm the page shows Available, and set the shell and auto-start as needed.
+3. Click **Start**.
+4. Return to the Console and click **Web Terminal** on the right side of the toolbar.
 
-- Console toolbar (top right) -> Extensions -> Ttyd Web Terminal
-- Settings -> Extensions -> Ttyd Web Terminal -> Open Terminal
+![Ttyd settings](../../zh/ui/images/settings-ext-ttyd.png)
 
-![web_terminal-2026-01-28-00-09-54](../../zh/feature_usage/images/web_terminal-2026-01-28-00-09-54.png)
+Options:
 
-![Ttyd web terminal settings](../../zh/ui/images/settings-2026-01-03-22-41-07.png)
+- **Start/Stop**: control the Ttyd service.
+- **Auto start**: run after system boot.
+- **Shell**: default shell, for example `/bin/bash`.
+- **View logs**: expand Ttyd output.
 
-If you see `/usr/bin/ttyd` not found, ttyd is not installed or the path is incorrect. Install it manually.
+If `ttyd` is not installed, the page reports unavailable. Install it on the system or through APK on One-KVM OS.
