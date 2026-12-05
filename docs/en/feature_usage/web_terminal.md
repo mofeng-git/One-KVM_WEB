@@ -9,7 +9,7 @@ Access the One-KVM device shell in the browser through ttyd. It is useful for lo
 3. Click **Start**.
 4. Return to the Console and click **Web Terminal** on the right side of the toolbar.
 
-![Ttyd settings](../../zh/ui/images/settings-ext-ttyd.png)
+![Ttyd settings](/img/ui/images/settings-ext-ttyd.png)
 
 Options:
 

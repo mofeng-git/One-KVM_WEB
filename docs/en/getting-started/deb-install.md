@@ -7,19 +7,20 @@ This guide explains how to install One-KVM with a `.deb` package on Debian/Ubunt
 - System requirements: Debian 11+ / Ubuntu 22+
 - Hardware: enable USB OTG or connect a CH340 + CH9329 HID cable (for HID emulation), connect a USB HDMI capture card, or use another video capture device you already have.
 
-!!! tip "Debian 13 (x86-64) extra dependency"
-    On **Debian 13, x86-64**, if One-KVM fails with:
+::: tip Debian 13 (x86-64) extra dependency
+On **Debian 13, x86-64**, if One-KVM fails with:
 
-    `error while loading shared libraries: libmfx.so.1: cannot open shared object file: No such file or directory`
+`error while loading shared libraries: libmfx.so.1: cannot open shared object file: No such file or directory`
 
-    the `libmfx` shared library is missing. It is not available in the Debian 13 default repositories; install the legacy `libmfx1` package manually, for example:
+the `libmfx` shared library is missing. It is not available in the Debian 13 default repositories; install the legacy `libmfx1` package manually, for example:
 
-    1. Download: [libmfx1_22.5.4-1_amd64.deb](http://ftp.cn.debian.org/debian/pool/main/i/intel-mediasdk/libmfx1_22.5.4-1_amd64.deb)
-    2. From the directory containing the file, run:
+1. Download: [libmfx1_22.5.4-1_amd64.deb](http://ftp.cn.debian.org/debian/pool/main/i/intel-mediasdk/libmfx1_22.5.4-1_amd64.deb)
+2. From the directory containing the file, run:
 
-    ```bash
-    apt install ./libmfx1_22.5.4-1_amd64.deb
-    ```
+```bash
+apt install ./libmfx1_22.5.4-1_amd64.deb
+```
+:::
 
 ## Install
 
@@ -53,5 +54,6 @@ echo "device" > /sys/devices/platform/soc/*/usb_role/*/role
 
 Open a browser and visit `http://<device-ip>:8080`
 
-!!! tip "First-time Access"
-    On the first visit, the system will guide you through initial setup, including creating the admin account.
+::: tip First-time Access
+On the first visit, the system will guide you through initial setup, including creating the admin account.
+:::

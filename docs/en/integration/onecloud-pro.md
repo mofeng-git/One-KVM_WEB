@@ -16,17 +16,17 @@ If you need to reflash the device later, write the new image to an SD card. Afte
 2. Plug one end of the USB male-to-male cable into the USB OTG port next to the QR code and the other end into a USB port on the target machine.
 3. Make sure all connections are secure, then connect Ethernet and power.
 
-!!! warning "Hardware safety warning"
+::: warning Hardware safety warning
+To avoid potential risks, such as the target device failing to boot or recognize devices, and in very rare cases hardware damage, we strongly recommend taking one of the following safety measures before using a USB male-to-male cable:
 
-    To avoid potential risks, such as the target device failing to boot or recognize devices, and in very rare cases hardware damage, we strongly recommend taking one of the following safety measures before using a USB male-to-male cable:
+Option 1: Cut or remove the red 5V power wire (VCC) in the USB cable, leaving only the data wires (D+/D−) and ground (GND), to prevent back-powering.
 
-    Option 1: Cut or remove the red 5V power wire (VCC) in the USB cable, leaving only the data wires (D+/D−) and ground (GND), to prevent back-powering.
+Option 2: Insert a USB hub with an independent power switch in the USB link and make sure its power switch is off when connecting.
 
-    Option 2: Insert a USB hub with an independent power switch in the USB link and make sure its power switch is off when connecting.
+Some low-power devices may be back-powered through the USB OTG port from the KVM device when main power is not connected. This can put the device into an abnormal state, and it may still fail to boot normally even after main power is connected later.
 
-    Some low-power devices may be back-powered through the USB OTG port from the KVM device when main power is not connected. This can put the device into an abnormal state, and it may still fail to boot normally even after main power is connected later.
-
-    **Unless you clearly understand the consequences, use the protections above to keep devices safe.**
+**Unless you clearly understand the consequences, use the protections above to keep devices safe.**
+:::
 
 **HDMI terminal**
 
@@ -74,8 +74,8 @@ The former integrated image provides HDMI output on both OneCloud Pro and Octopu
 
 The latter integrated image supports hardware codecs and can use Amlogic hardware encoders for AMLENC H.264/H.265 video encoding. The installation process is the same for both images, so choose according to your needs.
 
-![AMLENC hardware encoding test](../../zh/integration/images/onecloud-pro-amlenc-encoding-test.png)
-![Hardware codec devices](../../zh/integration/images/onecloud-pro-hwcodec-devices.png)
+![AMLENC hardware encoding test](/img/integration/images/onecloud-pro-amlenc-encoding-test.png)
+![Hardware codec devices](/img/integration/images/onecloud-pro-hwcodec-devices.png)
 
 ## Integrated Image Deployment
 
@@ -87,7 +87,7 @@ The latter integrated image supports hardware codecs and can use Amlogic hardwar
 
 The following screenshot shows the `armbian-install` process:
 
-![OneCloud Pro armbian-install process](../../zh/integration/images/onecloud-pro-armbian-install.jpg)
+![OneCloud Pro armbian-install process](/img/integration/images/onecloud-pro-armbian-install.jpg)
 
 ### Octopus Planet
 
@@ -108,30 +108,31 @@ After the first boot, the system has approximately 4.5 GB of available storage.
 2. Plug one end of the USB male-to-male cable into the USB OTG port next to the QR code and the other end into a USB port on the target machine.
 3. Make sure all connections are secure, then connect Ethernet and power.
 
-!!! warning "Hardware safety warning"
+::: warning Hardware safety warning
+To avoid potential risks, such as the target device failing to boot or recognize devices, and in very rare cases hardware damage, we strongly recommend taking one of the following safety measures before using a USB male-to-male cable:
 
-    To avoid potential risks, such as the target device failing to boot or recognize devices, and in very rare cases hardware damage, we strongly recommend taking one of the following safety measures before using a USB male-to-male cable:
+Option 1: Cut or remove the red 5V power wire (VCC) in the USB cable, leaving only the data wires (D+/D−) and ground (GND), to prevent back-powering.
 
-    Option 1: Cut or remove the red 5V power wire (VCC) in the USB cable, leaving only the data wires (D+/D−) and ground (GND), to prevent back-powering.
+Option 2: Insert a USB hub with an independent power switch in the USB link and make sure its power switch is off when connecting.
 
-    Option 2: Insert a USB hub with an independent power switch in the USB link and make sure its power switch is off when connecting.
+Some low-power devices may be back-powered through the USB OTG port from the KVM device when main power is not connected. This can put the device into an abnormal state, and it may still fail to boot normally even after main power is connected later.
 
-    Some low-power devices may be back-powered through the USB OTG port from the KVM device when main power is not connected. This can put the device into an abnormal state, and it may still fail to boot normally even after main power is connected later.
-
-    **Unless you clearly understand the consequences, use the protections above to keep devices safe.**
+**Unless you clearly understand the consequences, use the protections above to keep devices safe.**
+:::
 
 **HDMI terminal**
 
 The HDMI terminal displays the device IP address and software version.
 
-![OneCloud Pro HDMI terminal](../../zh/integration/images/onecloud-pro-hdmi-terminal.png)
+![OneCloud Pro HDMI terminal](/img/integration/images/onecloud-pro-hdmi-terminal.png)
 
 **SSH remote login**
 
 SSH is enabled by default on Armbian. The initial username and password are `root` / `1234`. Change the default password as soon as possible.
 
-!!! warning "System upgrade warning"
-    Do not use `apt upgrade` to upgrade the kernel and device tree. This may cause system problems and make OTG unavailable.
+::: warning System upgrade warning
+Do not use `apt upgrade` to upgrade the kernel and device tree. This may cause system problems and make OTG unavailable.
+:::
 
 **Changing the MAC address**
 

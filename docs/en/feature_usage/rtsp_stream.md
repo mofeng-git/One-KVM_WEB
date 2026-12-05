@@ -8,7 +8,7 @@ RTSP output uses H.264/H.265 and locks the codec while running. If RustDesk is a
 
 Open **Settings → Extensions → Third-party Access → RTSP Streaming**.
 
-![RTSP configuration](../../zh/feature_usage/images/rtsp_stream-config.png)
+![RTSP configuration](/img/feature_usage/images/rtsp_stream-config.png)
 
 | Item | Description | Example/Default |
 | --- | --- | --- |
@@ -59,4 +59,4 @@ ffmpeg -i rtsp://192.168.1.127:8554/live -c copy onekvm-rtsp.mp4
 
 You can also add the stream URL in PotPlayer, VLC, or similar players.
 
-![PotPlayer RTSP test](../../zh/feature_usage/images/rtsp_stream-client.png)
+![PotPlayer RTSP test](/img/feature_usage/images/rtsp_stream-client.png)

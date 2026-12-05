@@ -13,22 +13,23 @@ This guide explains how to install One-KVM directly on the Feiniu NAS (FnNAS) sy
 
 The app is listed in the FnNAS App Store; you can install it from there.
 
-![fnnas-install-2026-01-27-22-37-38](../../zh/getting-started/images/fnnas-install-2026-01-27-22-37-38.png)
+![fnnas-install-2026-01-27-22-37-38](/img/getting-started/images/fnnas-install-2026-01-27-22-37-38.png)
 
 ### Manual install
 
 Download the FnNAS package (`.fpk`) to the file system, then perform a manual install in the FnNAS App Store.
 
-![fnnas-install-2026-01-20-15-35-14](../../zh/getting-started/images/fnnas-install-2026-01-20-15-35-14.png)
+![fnnas-install-2026-01-20-15-35-14](/img/getting-started/images/fnnas-install-2026-01-20-15-35-14.png)
 
-![fnnas-install-2026-01-20-15-36-02](../../zh/getting-started/images/fnnas-install-2026-01-20-15-36-02.png)
+![fnnas-install-2026-01-20-15-36-02](/img/getting-started/images/fnnas-install-2026-01-20-15-36-02.png)
 
 ## Access the Web UI
 
 Open a browser and visit `http://<device-ip>:8420`
 
-!!! tip "First-time Access"
-    On the first visit, the system will guide you through initial setup, including creating the admin account.
+::: tip First-time Access
+On the first visit, the system will guide you through initial setup, including creating the admin account.
+:::
 
 ## Update the App
 

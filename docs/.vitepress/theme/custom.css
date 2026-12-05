@@ -1,0 +1,231 @@
+:root {
+  --vp-c-brand-1: #2f6fed;
+  --vp-c-brand-2: #245bd0;
+  --vp-c-brand-3: #1d4cb0;
+  --vp-c-brand-soft: rgba(47, 111, 237, 0.14);
+}
+
+/* Buttons migrated from MkDocs Material's .md-button syntax. */
+.vp-doc a.md-button,
+.vp-doc button.md-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  margin: 0.35rem 0.6rem 0.35rem 0;
+  padding: 0.58rem 1.15rem;
+  border: 1px solid var(--vp-c-divider);
+  border-radius: 8px;
+  background: var(--vp-c-bg-soft);
+  color: var(--vp-c-text-1);
+  font-size: 0.95rem;
+  font-weight: 600;
+  line-height: 1.2;
+  text-decoration: none;
+  cursor: pointer;
+  transition:
+    border-color 0.2s,
+    background-color 0.2s,
+    color 0.2s;
+}
+
+.vp-doc a.md-button:hover,
+.vp-doc button.md-button:hover {
+  border-color: var(--vp-c-brand-1);
+  color: var(--vp-c-brand-1);
+  text-decoration: none;
+}
+
+.vp-doc a.md-button--primary,
+.vp-doc button.md-button--primary {
+  border-color: var(--vp-c-brand-1);
+  background: var(--vp-c-brand-1);
+  color: #fff;
+}
+
+.vp-doc a.md-button--primary:hover,
+.vp-doc button.md-button--primary:hover {
+  border-color: var(--vp-c-brand-2);
+  background: var(--vp-c-brand-2);
+  color: #fff;
+}
+
+/* Public config modal (RustDesk / EasyTier / WebRTC). */
+.rustdesk-config-dialog {
+  width: min(680px, calc(100vw - 2rem));
+  padding: 0;
+  border: 0;
+  border-radius: 8px;
+  background: var(--vp-c-bg);
+  color: var(--vp-c-text-1);
+  box-shadow: 0 1rem 3rem rgba(0, 0, 0, 0.28);
+}
+
+.rustdesk-config-dialog::backdrop {
+  background: rgba(0, 0, 0, 0.48);
+}
+
+.rustdesk-config-dialog__shell {
+  margin: 0;
+}
+
+.rustdesk-config-dialog__head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 1rem 1.25rem;
+  border-bottom: 1px solid var(--vp-c-divider);
+}
+
+.rustdesk-config-dialog__head h2 {
+  margin: 0;
+  font-size: 1rem;
+  line-height: 1.4;
+}
+
+.rustdesk-config-dialog__close {
+  width: 2rem;
+  height: 2rem;
+  border: 0;
+  border-radius: 4px;
+  background: transparent;
+  color: var(--vp-c-text-1);
+  font-size: 1.5rem;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.rustdesk-config-dialog__close:hover {
+  background: var(--vp-c-default-soft);
+}
+
+.rustdesk-config-dialog__body {
+  padding: 1.25rem;
+}
+
+.rustdesk-config-dialog__content {
+  display: grid;
+  gap: 0.75rem;
+}
+
+.rustdesk-config-card {
+  padding: 0.85rem;
+  border: 1px solid var(--vp-c-divider);
+  border-radius: 6px;
+}
+
+.rustdesk-config-card h3 {
+  margin: 0 0 0.6rem;
+  font-size: 0.9rem;
+}
+
+.rustdesk-config-list {
+  display: grid;
+  grid-template-columns: 8rem minmax(0, 1fr);
+  gap: 0.55rem 0.8rem;
+  margin: 0;
+  font-size: 0.75rem;
+  line-height: 1.5;
+}
+
+.rustdesk-config-list dt {
+  color: var(--vp-c-text-2);
+  font-weight: 600;
+}
+
+.rustdesk-config-list dd {
+  min-width: 0;
+  margin: 0;
+}
+
+.rustdesk-config-list code {
+  font-size: inherit;
+  line-height: inherit;
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+
+@media (max-width: 520px) {
+  .rustdesk-config-list {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Sponsor cards on the home page. */
+.sponsor-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1rem;
+  margin: 1.25rem 0;
+}
+
+.vp-doc a.sponsor-card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  padding: 1.25rem;
+  border: 1px solid var(--vp-c-divider);
+  border-radius: 12px;
+  background: var(--vp-c-bg-soft);
+  color: var(--vp-c-text-1);
+  text-decoration: none;
+  transition:
+    border-color 0.2s,
+    box-shadow 0.2s,
+    transform 0.2s;
+}
+
+.vp-doc a.sponsor-card:hover {
+  border-color: var(--vp-c-brand-1);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+  color: var(--vp-c-text-1);
+  text-decoration: none;
+  transform: translateY(-2px);
+}
+
+.sponsor-card__tag {
+  align-self: flex-start;
+  padding: 0.12rem 0.55rem;
+  border-radius: 999px;
+  background: var(--vp-c-brand-soft);
+  color: var(--vp-c-brand-1);
+  font-size: 0.72rem;
+  font-weight: 600;
+  line-height: 1.6;
+}
+
+.sponsor-card__logo {
+  height: 56px;
+  width: auto;
+  max-width: 100%;
+  margin: 0.35rem 0 0.15rem;
+  object-fit: contain;
+  object-position: left center;
+}
+
+/* Keep dark sponsor logos legible in dark mode. */
+.dark .sponsor-card__logo {
+  padding: 5px;
+  border-radius: 8px;
+  background: #fff;
+  box-sizing: border-box;
+}
+
+.sponsor-card__title {
+  margin: 0;
+  font-size: 1.05rem;
+  font-weight: 700;
+  line-height: 1.4;
+}
+
+.sponsor-card__desc {
+  margin: 0;
+  color: var(--vp-c-text-2);
+  font-size: 0.9rem;
+  line-height: 1.6;
+}
+
+/* A little breathing room for home-page content below the features. */
+.VPHome .vp-doc.container {
+  padding-top: 8px;
+}

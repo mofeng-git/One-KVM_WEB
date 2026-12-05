@@ -9,18 +9,19 @@ Use the buttons or keyboard:
 
 ## 1. Account
 
-![Onboarding account](../../zh/ui/images/onboarding-account.png)
+![Onboarding account](/img/ui/images/onboarding-account.png)
 
 - **Username**: at least 2 characters.
 - **Password**: at least 4 characters. A strength indicator is shown.
 - **Confirm password**: enter the password again.
 
-!!! tip "Password advice"
-    Use at least 8 characters with upper/lowercase letters, digits, and symbols.
+::: tip Password advice
+Use at least 8 characters with upper/lowercase letters, digits, and symbols.
+:::
 
 ## 2. Audio and Video
 
-![Onboarding audio and video](../../zh/ui/images/onboarding-av.png)
+![Onboarding audio and video](/img/ui/images/onboarding-av.png)
 
 - **Video device**: USB capture card, MIPI CSI, or HDMI IN.
 - **Input format**: usually Motion-JPEG; H.264/H.265 when supported.
@@ -30,7 +31,7 @@ Use the buttons or keyboard:
 
 ## 3. Keyboard and Mouse
 
-![Onboarding HID](../../zh/ui/images/onboarding-hid.png)
+![Onboarding HID](/img/ui/images/onboarding-hid.png)
 
 Select a HID driver and configure its device:
 
@@ -44,7 +45,7 @@ Click **Wiring** for connection help or refresh to rescan devices. Click **Use t
 
 ## 4. Extensions
 
-![Onboarding extensions](../../zh/ui/images/onboarding-extensions.png)
+![Onboarding extensions](/img/ui/images/onboarding-extensions.png)
 
 Choose services to start automatically. The wizard currently offers **Web Terminal (ttyd)**. Other plugins can be installed later under **Settings → Plugins**.
 

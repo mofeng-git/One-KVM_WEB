@@ -10,7 +10,7 @@ VNC uses the third-party video output codec. While VNC is running, the codec is 
 
 Open **Settings → Extensions → Third-party Access → VNC Remote Control**.
 
-![VNC configuration](../../zh/feature_usage/images/vnc_remote-config.png)
+![VNC configuration](/img/feature_usage/images/vnc_remote-config.png)
 
 | Item | Description | Example/Default |
 | --- | --- | --- |
@@ -39,12 +39,12 @@ In TigerVNC Viewer, enter the One-KVM VNC address:
 device-ip:5900
 ```
 
-![TigerVNC server address](../../zh/feature_usage/images/vnc_remote-tigervnc-server.png)
+![TigerVNC server address](/img/feature_usage/images/vnc_remote-tigervnc-server.png)
 
 Enter the VNC password configured in One-KVM.
 
-![TigerVNC authentication](../../zh/feature_usage/images/vnc_remote-tigervnc-auth.png)
+![TigerVNC authentication](/img/feature_usage/images/vnc_remote-tigervnc-auth.png)
 
 After connecting, you can view and control the target from the TigerVNC window.
 
-![TigerVNC session](../../zh/feature_usage/images/vnc_remote-session.png)
+![TigerVNC session](/img/feature_usage/images/vnc_remote-session.png)

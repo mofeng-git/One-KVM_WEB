@@ -4,17 +4,17 @@ Integrated images can be downloaded from the network drive or GitHub.
 
 Download and extract the OEC TURBO flashing tool and the One-KVM integrated image, then open the flashing tool directory. We recommend renaming the extracted image to a shorter name, such as `OEC.img`, so the flashing progress remains visible.
 
-![OEC TURBO flashing files](../../img/image-20251001081900000.png)
+![OEC TURBO flashing files](/img/image-20251001081900000.png)
 
 If the Rockchip driver has not been installed before, run `OEC-TUBRO刷机工具\RK3566刷机驱动\DriverInstall.exe` to install it. Skip this step if the driver is already installed.
 
-![Rockchip driver installer](../../img/image-20251001082100000.png)
+![Rockchip driver installer](/img/image-20251001082100000.png)
 
 Open `RKDevTool.exe`, click the ellipsis button next to each path, and update the boot file and One-KVM system image paths. The boot file is `MiniLoaderAll.bin` in the flashing tool directory.
 
 The image also works with other OECT variants and OEC devices, but you must replace `MiniLoaderAll.bin` with the appropriate boot file before flashing. See [Flashing Armbian on Netcenter OEC/OECT](https://blog.dmoe.top/posts/course-OECT-armbian) for details.
 
-![RKDevTool file selection](../../img/image-20251001082200000.png)
+![RKDevTool file selection](/img/image-20251001082200000.png)
 
 **Start flashing**
 
@@ -28,13 +28,13 @@ To disassemble a Netcenter OEC:
 4. Remove the eight screws from the inner enclosure. Insert a card into the gap on the left, carefully pry it open, and remove the inner enclosure.
 5. Locate the resistor to be shorted on the front of the mainboard.
 
-![OEC mainboard MASKROM resistor](../../img/image-20251001082300000.png)
+![OEC mainboard MASKROM resistor](/img/image-20251001082300000.png)
 
 Short the resistor first, then connect the USB Type-C data cable. The device does not require its 12 V DC power supply while flashing. Release the shorting tool after approximately two seconds. When the application reports that a MASKROM device has been detected, click **Run** and wait for the image to finish flashing.
 
 If a newer flashing tool reports that the system exceeds the flash size, select the forced address write option above the **Run** button and try again.
 
-![RKDevTool flashing progress](../../img/image-20251001082500000.png)
+![RKDevTool flashing progress](/img/image-20251001082500000.png)
 
 After flashing is complete, disconnect the USB Type-C cable and connect the 12 V DC power supply to start the system.
 
@@ -48,17 +48,17 @@ After the first boot, the system has approximately 5.1 GB of available storage.
 
 The USB Type-C port is the USB OTG port and connects to the target machine. The standard USB 3.0 port connects to a USB capture card.
 
-!!! warning "Hardware safety warning"
+::: warning Hardware safety warning
+To avoid potential risks, such as the target device failing to boot or recognize devices, and in very rare cases hardware damage, we strongly recommend taking one of the following safety measures before using a USB cable:
 
-    To avoid potential risks, such as the target device failing to boot or recognize devices, and in very rare cases hardware damage, we strongly recommend taking one of the following safety measures before using a USB cable:
+Option 1: Cut or remove the red 5 V power wire (VCC) in the USB cable, leaving only the data wires (D+/D−) and ground (GND), to prevent back-powering.
 
-    Option 1: Cut or remove the red 5 V power wire (VCC) in the USB cable, leaving only the data wires (D+/D−) and ground (GND), to prevent back-powering.
+Option 2: Insert a USB hub with an independent power switch in the USB link and make sure its power switch is off when connecting.
 
-    Option 2: Insert a USB hub with an independent power switch in the USB link and make sure its power switch is off when connecting.
+Some low-power devices may be back-powered through the USB OTG port from the KVM device when main power is not connected. This can put the device into an abnormal state, and it may still fail to boot normally even after main power is connected later.
 
-    Some low-power devices may be back-powered through the USB OTG port from the KVM device when main power is not connected. This can put the device into an abnormal state, and it may still fail to boot normally even after main power is connected later.
-
-    **Unless you clearly understand the consequences, use the protections above to keep devices safe.**
+**Unless you clearly understand the consequences, use the protections above to keep devices safe.**
+:::
 
 **SSH remote login**
 
@@ -93,17 +93,17 @@ The image can only be flashed onto original locked OEC/OECT devices. Do not flas
 
 Download and extract the OEC TURBO flashing tool and the One-KVM integrated image, then open the flashing tool directory. We recommend renaming the extracted One-KVM image to a shorter name, such as `OEC.img`, and placing it in the flashing tool directory so that the flashing progress remains visible.
 
-![OEC TURBO flashing files](../../img/image-20251001081900000.png)
+![OEC TURBO flashing files](/img/image-20251001081900000.png)
 
 If the Rockchip driver has not been installed before, run `OEC-TUBRO刷机工具\RK3566刷机驱动\DriverInstall.exe` to install it. Skip this step if the driver is already installed.
 
-![Rockchip driver installer](../../img/image-20251001082100000.png)
+![Rockchip driver installer](/img/image-20251001082100000.png)
 
 Open `RKDevTool.exe`, click the ellipsis button next to each path, and update the boot file and One-KVM system image paths. The boot file is `MiniLoaderAll.bin` in the flashing tool directory.
 
 The image also works with other OECT variants and OEC devices, but you must replace `MiniLoaderAll.bin` with the appropriate boot file before flashing. See [Flashing Armbian on Netcenter OEC/OECT](https://blog.dmoe.top/posts/course-OECT-armbian) for details.
 
-![RKDevTool file selection](../../img/image-20251001082200000.png)
+![RKDevTool file selection](/img/image-20251001082200000.png)
 
 **Start flashing**
 
@@ -117,13 +117,13 @@ To disassemble a Netcenter OEC:
 4. Remove the eight screws from the inner enclosure. Insert a card into the gap on the left, carefully pry it open, and remove the inner enclosure.
 5. Locate the resistor to be shorted on the front of the mainboard.
 
-![OEC mainboard MASKROM resistor](../../img/image-20251001082300000.png)
+![OEC mainboard MASKROM resistor](/img/image-20251001082300000.png)
 
 Short the resistor first, then connect the USB Type-C data cable. The device does not require its 12 V DC power supply while flashing. Release the shorting tool after approximately two seconds. When the application reports that a MASKROM device has been detected, click **Run** and wait for the image to finish flashing.
 
 If a newer flashing tool reports that the system exceeds the flash size, select the forced address write option above the **Run** button and try again.
 
-![RKDevTool flashing progress](../../img/image-20251001082500000.png)
+![RKDevTool flashing progress](/img/image-20251001082500000.png)
 
 After flashing is complete, disconnect the USB Type-C cable and connect the 12 V DC power supply to start the system.
 
@@ -137,24 +137,25 @@ After the first boot, the system has approximately 5.1 GB of available storage.
 
 Connect the USB Type-C OTG port to the target machine. Connect the USB capture card to the standard USB 3.0 port.
 
-!!! warning "Hardware safety warning"
+::: warning Hardware safety warning
+To avoid potential risks, such as the target device failing to boot or recognize devices, and in very rare cases hardware damage, we strongly recommend taking one of the following safety measures before using a USB cable:
 
-    To avoid potential risks, such as the target device failing to boot or recognize devices, and in very rare cases hardware damage, we strongly recommend taking one of the following safety measures before using a USB cable:
+Option 1: Cut or remove the red 5 V power wire (VCC) in the USB cable, leaving only the data wires (D+/D−) and ground (GND), to prevent back-powering.
 
-    Option 1: Cut or remove the red 5 V power wire (VCC) in the USB cable, leaving only the data wires (D+/D−) and ground (GND), to prevent back-powering.
+Option 2: Insert a USB hub with an independent power switch in the USB link and make sure its power switch is off when connecting.
 
-    Option 2: Insert a USB hub with an independent power switch in the USB link and make sure its power switch is off when connecting.
+Some low-power devices may be back-powered through the USB OTG port from the KVM device when main power is not connected. This can put the device into an abnormal state, and it may still fail to boot normally even after main power is connected later.
 
-    Some low-power devices may be back-powered through the USB OTG port from the KVM device when main power is not connected. This can put the device into an abnormal state, and it may still fail to boot normally even after main power is connected later.
-
-    **Unless you clearly understand the consequences, use the protections above to keep devices safe.**
+**Unless you clearly understand the consequences, use the protections above to keep devices safe.**
+:::
 
 **SSH remote login**
 
 SSH is enabled by default on Armbian. The initial username and password are `root` / `1234`.
 
-!!! warning "System upgrade warning"
-    Do not use `apt upgrade` to upgrade the kernel and device tree. This may cause system problems and make OTG unavailable.
+::: warning System upgrade warning
+Do not use `apt upgrade` to upgrade the kernel and device tree. This may cause system problems and make OTG unavailable.
+:::
 
 **USB function combinations**
 

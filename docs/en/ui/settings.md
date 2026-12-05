@@ -4,7 +4,7 @@ The Settings page configures appearance, account, network, video, HID, ATX, exte
 
 ## Open Settings
 
-After signing in, click the gear icon :material-cog: in the top-right corner.
+After signing in, click the gear icon ⚙️ in the top-right corner.
 
 The left sidebar is grouped by category and changes with platform capabilities, compiled features, and installed plugins.
 
@@ -20,7 +20,7 @@ The bottom of the sidebar contains **OpenWRT System Management** (One-KVM OS onl
 
 ### Appearance
 
-![Appearance settings](../../zh/ui/images/settings-appearance.png)
+![Appearance settings](/img/ui/images/settings-appearance.png)
 
 - **Theme**: light, dark, or follow system.
 - **Console layout**: top bar, floating bar, or sidebar. The layout is stored in the current browser.
@@ -29,19 +29,20 @@ The bottom of the sidebar contains **OpenWRT System Management** (One-KVM OS onl
 
 ### Account
 
-![Account settings](../../zh/ui/images/settings-account.png)
+![Account settings](/img/ui/images/settings-account.png)
 
 - **Username**: change the console login name; the current password is required.
 - **Change password**: enter the current password, new password, and confirmation.
 - **Two-factor authentication**: enable TOTP 2FA with an authenticator app.
 - **Session policy**: allow or disallow multiple simultaneous web sessions. When disabled, a new login invalidates the previous session.
 
-!!! tip "Lost 2FA access"
-    Run `one-kvm user disable-totp` on the device to disable TOTP, or `one-kvm user set-password` to reset the password.
+::: tip Lost 2FA access
+Run `one-kvm user disable-totp` on the device to disable TOTP, or `one-kvm user set-password` to reset the password.
+:::
 
 ### Network
 
-![Network settings](../../zh/ui/images/settings-network.png)
+![Network settings](/img/ui/images/settings-network.png)
 
 - **Ports and protocol**: enable HTTPS and set HTTP/HTTPS ports. Only one port is active at a time, selected by the HTTPS switch. Saving restarts the service.
 - **Listen addresses**: all addresses, localhost only, or a custom list; IPv6 can be enabled.
@@ -49,7 +50,7 @@ The bottom of the sidebar contains **OpenWRT System Management** (One-KVM OS onl
 
 ### About
 
-![About page](../../zh/ui/images/settings-about.png)
+![About page](/img/ui/images/settings-about.png)
 
 - **System monitoring**: CPU, memory, system partition, and MSD partition usage.
 - **Version and system**: software version, OS, CPU, architecture, kernel, and hostname with a copy button.
@@ -59,7 +60,7 @@ The bottom of the sidebar contains **OpenWRT System Management** (One-KVM OS onl
 
 ### Video
 
-![Video settings](../../zh/ui/images/settings-video.png)
+![Video settings](/img/ui/images/settings-video.png)
 
 - **Keep capture alive**: keep the capture device open for faster recovery.
 - **Video capture**: select device, input format, resolution, and frame rate.
@@ -68,14 +69,15 @@ The bottom of the sidebar contains **OpenWRT System Management** (One-KVM OS onl
 
 The public STUN/TURN configuration is available without a password. It is hidden by default and shown locally in the browser after you click the button.
 
-!!! warning "Usage notice"
-    Public STUN/TURN services are provided for free with no guarantee of availability, stability, latency, or quality. Do not abuse them, generate excessive traffic, attack services, occupy resources in bulk, or use them for illegal activity.
+::: warning Usage notice
+Public STUN/TURN services are provided for free with no guarantee of availability, stability, latency, or quality. Do not abuse them, generate excessive traffic, attack services, occupy resources in bulk, or use them for illegal activity.
+:::
 
 <button type="button" class="md-button md-button--primary" data-public-config="webrtc">View WebRTC STUN/TURN public config</button>
 
 ### HID
 
-![HID settings](../../zh/ui/images/settings-hid.png)
+![HID settings](/img/ui/images/settings-hid.png)
 
 - **Driver and device**: USB OTG, CH9329, CH9329 + OTG, Bluetooth HID, or disabled. View wiring, refresh devices, and apply the driver.
 - **HID functions**: standard keyboard, consumer keyboard, keyboard LEDs, relative mouse, absolute mouse.
@@ -84,26 +86,27 @@ The public STUN/TURN configuration is available without a password. It is hidden
 - **USB network bridge**: NCM, ECM, or RNDIS mode and the bridge interface.
 - **Advanced device identity**: VID/PID, manufacturer, product name, and serial number.
 
-!!! warning "USB re-enumeration"
-    Saving HID functions, MSD, USB network, or device descriptors reconnects the USB device. If the controller cannot support the combination, the change fails and the previous configuration is restored.
+::: warning USB re-enumeration
+Saving HID functions, MSD, USB network, or device descriptors reconnects the USB device. If the controller cannot support the combination, the change fails and the previous configuration is restored.
+:::
 
 ### ATX
 
-![ATX settings](../../zh/ui/images/settings-atx.png)
+![ATX settings](/img/ui/images/settings-atx.png)
 
 - **Power management**: disabled, GPIO, USB LCUS HID relay, or USB LCUS serial relay; configure power, reset, power LED, and HDD activity.
 - **Wake-on-LAN**: select the network interface used to send WOL magic packets.
 
 ### Environment
 
-![Environment settings](../../zh/ui/images/settings-environment.png)
+![Environment settings](/img/ui/images/settings-environment.png)
 
 - **OTG self-check**: verify USB OTG, gadget, and UDC.
 - **Hardware encoder test**: detect usable hardware video encoders.
 
 ### Other
 
-![Other settings](../../zh/ui/images/settings-other.png)
+![Other settings](/img/ui/images/settings-other.png)
 
 - **Device controls**: reboot or power off the device running One-KVM.
 - **Hardware watchdog**: trigger a hardware reset if the system or application hangs.
@@ -115,7 +118,7 @@ Extension menus depend on installed plugins and platform capabilities. Install a
 
 ### Ttyd Web Terminal
 
-![Ttyd web terminal](../../zh/ui/images/settings-ext-ttyd.png)
+![Ttyd web terminal](/img/ui/images/settings-ext-ttyd.png)
 
 - Start, stop, and save the Ttyd service.
 - Configure auto-start and the shell.
@@ -125,7 +128,7 @@ The page reports unavailable when `ttyd` is not installed.
 
 ### MCP Service
 
-![MCP service](../../zh/ui/images/settings-mcp.png)
+![MCP service](/img/ui/images/settings-mcp.png)
 
 - **Enable MCP**: allow external AI tools to connect.
 - **Request rate**: global requests per second, 1–100.
@@ -136,7 +139,7 @@ MCP tools cover screen capture, screenshots, HID actions, power, WOL, and virtua
 
 ### Third-party Access
 
-![Third-party access](../../zh/ui/images/settings-third-party-access.png)
+![Third-party access](/img/ui/images/settings-third-party-access.png)
 
 After installing the corresponding plugin, this page shows RTSP, RustDesk, and VNC configuration, plus Redfish:
 
@@ -149,7 +152,7 @@ Every plugin card supports start, stop, save, auto-start, and logs. Third-party 
 
 ### Remote Access
 
-![Remote access](../../zh/ui/images/settings-ext-remote-access.png)
+![Remote access](/img/ui/images/settings-ext-remote-access.png)
 
 After installing plugins, this page shows:
 
@@ -162,7 +165,7 @@ Each card supports start, stop, save, auto-start, and logs.
 
 ### Plugins
 
-![Plugin management](../../zh/ui/images/settings-plugin-management.png)
+![Plugin management](/img/ui/images/settings-plugin-management.png)
 
 - **Upload package**: install an `.onepkg` file.
 - **Install from URL**: download and install from an HTTP(S) URL.
@@ -170,8 +173,9 @@ Each card supports start, stop, save, auto-start, and logs.
 
 Reinstalling the same ID upgrades the plugin and preserves configuration, enabled state, and plugin data. Uninstalling stops the process and removes its configuration and data.
 
-!!! warning "Security"
-    Plugins are native executables running as the One-KVM service account. Only install packages from trusted sources.
+::: warning Security
+Plugins are native executables running as the One-KVM service account. Only install packages from trusted sources.
+:::
 
 ## Bottom Entries
 

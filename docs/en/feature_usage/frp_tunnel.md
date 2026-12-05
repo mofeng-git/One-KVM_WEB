@@ -8,7 +8,7 @@ Prepare the FRPS address, port, token, and remote port. You can use a self-hoste
 
 Open **Settings → Extensions → Remote Access → frp**.
 
-![frp configuration](../../zh/feature_usage/images/frp_tunnel-config.png)
+![frp configuration](/img/feature_usage/images/frp_tunnel-config.png)
 
 | Item | Description | Example/Default |
 | --- | --- | --- |
@@ -58,5 +58,6 @@ http://server-address:remote-port
 
 Use `https://` when One-KVM HTTPS or the provider's HTTPS endpoint is configured.
 
-!!! warning "Security"
-    frp exposes One-KVM to the internet. Use a strong password and avoid common, easily scanned remote ports.
+::: warning Security
+frp exposes One-KVM to the internet. Use a strong password and avoid common, easily scanned remote ports.
+:::

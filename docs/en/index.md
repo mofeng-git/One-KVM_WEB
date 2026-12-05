@@ -1,100 +1,72 @@
-# One-KVM Rust Docs
+---
+layout: home
 
-One-KVM Rust is a lightweight IP-KVM solution written in Rust, enabling BIOS-level remote control of servers and workstations over the network.
+hero:
+  name: One-KVM
+  text: Powered by Rust and Tokio
+  tagline: An open-source, free, and easy-to-use IPKVM solution
+  actions:
+    - theme: brand
+      text: Get Started
+      link: /en/getting-started/docker-install
 
-**Project goals**: deliver an open, lightweight, easy-to-use IP-KVM solution.
+features:
+  - title: Zero Config Files
+    details: Configure all system and hardware settings in the web UI without editing config files
+  - title: Written in Rust
+    details: Lightweight, safe, reliable, and high performance
+  - title: Virtual Media
+    details: Supports ISO images, virtual disks, and Ventoy USB mode for easier installation and booting
+  - title: Extensible
+    details: Web terminal, RustDesk integration, GOSTC tunneling, EasyTier networking, and more
+  - title: Deep Hardware Support
+    details: Supports Amlogic V4L2M2M encoding/decoding and is deeply adapted to various hardware
+  - title: Cross-Platform
+    details: Supports Windows / Linux on X64 / ARM64 / ARMHF architectures
 
-- **Open**: not tied to a specific hardware profile; runs reliably in many environments.
-- **Lightweight**: distributed as binaries with minimal dependencies and straightforward deployment.
-- **Easy to use**: no hand-editing configuration files—all parameters are adjusted in the web UI.
+---
 
-<div class="grid cards" markdown>
+## Related Links
 
--   :material-cog-off:{ .lg .middle } __Zero Config Files__
-
-    ---
-
-    Configure audio/video and mouse/keyboard devices in the web UI without editing config files
-
--   :material-usb-flash-drive:{ .lg .middle } __Virtual Media__
-
-    ---
-
-    Supports virtual disks and Ventoy USB mode for easier installs and booting
-
--   :material-puzzle:{ .lg .middle } __Extensions__
-
-    ---
-
-    Web terminal, RustDesk integration, GOSTC tunneling, EasyTier networking, and more
-
--   :material-language-rust:{ .lg .middle } __Rust Rewrite__
-
-    ---
-
-    Lightweight, safe, reliable, and high performance
-
-</div>
-
-> One-KVM Python is no longer maintained. For legacy materials, see the [One-KVM Python tutorial](python/index.md).
-
-## Quick Start
-
-[Docker install :material-arrow-right:](getting-started/docker-install.md){ .md-button .md-button--primary }
-
-[DEB package install :material-arrow-right:](getting-started/deb-install.md){ .md-button .md-button--primary }
-
-[FnNAS install :material-arrow-right:](getting-started/fnnas-install.md){ .md-button .md-button--primary }
-
-[First-time onboarding :material-arrow-right:](ui/onboarding.md){ .md-button }
-
-## Support
-
-**Bug Reports, Discussion, and Technical Support**
-
-- GitHub Issues: [https://github.com/mofeng-git/One-KVM/issues](https://github.com/mofeng-git/One-KVM/issues)
 - QQ Group: 569514148
+- GitHub Issues: [https://github.com/mofeng-git/One-KVM/issues](https://github.com/mofeng-git/One-KVM/issues)
 
-**Prebuilt Hardware Kits**
-
-The author does not currently sell prebuilt hardware kits due to limited time. If you need one, you can build it yourself or buy a third-party kit.
-
-**[Yuanfang](https://runyf.cn/)** is a long-term sponsor. If you need a prebuilt kit, you can also check their store (Xianyu username: Xiaoyuan Technical Store).
 
 ## Downloads
 
-Henan Education and Research Network Mirror: [http://mirrors.ha.edu.cn/github-release/mofeng-git/One-KVM/](http://mirrors.ha.edu.cn/github-release/mofeng-git/One-KVM/) (install packages only)
+**Install Package Downloads**
 
-Login-free download: [https://pan.huang1111.cn/s/mxkx3T1](https://pan.huang1111.cn/s/mxkx3T1) (sponsored by the Huang1111 public-welfare program; latest images only)
+- GitHub Releases: [https://github.com/mofeng-git/One-KVM/releases](https://github.com/mofeng-git/One-KVM/releases)
+- Henan Education and Research Network Mirror: [http://mirrors.ha.edu.cn/github-release/mofeng-git/One-KVM/](http://mirrors.ha.edu.cn/github-release/mofeng-git/One-KVM/)
 
-Baidu Netdisk: [https://pan.baidu.com/s/166-2Y8PBF4SbHXFkGmFJYg?pwd=o9aj](https://pan.baidu.com/s/166-2Y8PBF4SbHXFkGmFJYg?pwd=o9aj) (includes latest and historical images; most complete)
+**Image Downloads**
 
-GitHub Releases: [https://github.com/mofeng-git/One-KVM/releases](https://github.com/mofeng-git/One-KVM/releases) (includes some images)
+- Baidu Netdisk: [https://pan.baidu.com/s/166-2Y8PBF4SbHXFkGmFJYg?pwd=o9aj](https://pan.baidu.com/s/166-2Y8PBF4SbHXFkGmFJYg?pwd=o9aj)
+- Login-free download: [https://pan.huang1111.cn/s/mxkx3T1](https://pan.huang1111.cn/s/mxkx3T1) (sponsored by the Huang1111 public-welfare program)
 
-## Sponsorship
+## Project Roadmap
 
-If One-KVM helps you, consider supporting the project so development and maintenance can continue.
+![One-KVM project roadmap overview](/img/one-kvm-roadmap.png)
 
-[Sponsorship plan and acknowledgements](other/thanks.md)
+## Acknowledgements
 
-## Sponsors
-
-This project is supported by the following sponsors:
-
-**File storage service:**
-
-- **[Huang1111 Public Welfare](https://pan.huang1111.cn/s/mxkx3T1)** — provides login-free download hosting
-
-**Cloud service provider**
-
-- **[LinFeng Cloud](https://www.dkdun.cn)** — sponsors this project's server
-
-<img style="height:128px;width:auto;" alt="LinFeng Cloud" src="../img/36076FEFF0898A80EBD5756D28F4076C.png" />
-
-LinFeng Cloud offers premium network routes in China and abroad, high-frequency game servers, and high-bandwidth servers.
-
-- **[Beita Network](https://my.beita.cc/?ref=github_onekvm)** — sponsors this project's server
-
-  <img style="height:128px;width:auto;" alt="BTBT" src="../img/btbt.png" />
-
-  Remote desktops, consumer GPU servers, and dedicated physical servers with fully automated online delivery.
+<div class="sponsor-grid">
+  <a class="sponsor-card" href="https://pan.huang1111.cn/s/mxkx3T1" target="_blank" rel="noreferrer">
+    <span class="sponsor-card__tag">File storage service</span>
+    <img class="sponsor-card__logo" alt="Huang1111" src="/img/huang1111.png" />
+    <span class="sponsor-card__title">Huang1111 Public Welfare</span>
+    <span class="sponsor-card__desc">Provides login-free download hosting</span>
+  </a>
+  <a class="sponsor-card" href="https://www.dkdun.cn" target="_blank" rel="noreferrer">
+    <span class="sponsor-card__tag">Cloud service provider</span>
+    <img class="sponsor-card__logo" alt="LinFeng Cloud" src="/img/36076FEFF0898A80EBD5756D28F4076C.png" />
+    <span class="sponsor-card__title">LinFeng Cloud</span>
+    <span class="sponsor-card__desc">Offers premium network routes in China and abroad, high-frequency game servers, and high-bandwidth servers.</span>
+  </a>
+  <a class="sponsor-card" href="https://my.beita.cc/?ref=github_onekvm" target="_blank" rel="noreferrer">
+    <span class="sponsor-card__tag">Cloud service provider</span>
+    <img class="sponsor-card__logo" alt="Beita Network" src="/img/btbt.png" />
+    <span class="sponsor-card__title">Beita Network</span>
+    <span class="sponsor-card__desc">Remote desktops, consumer GPU servers, and dedicated physical servers with fully automated online delivery.</span>
+  </a>
+</div>

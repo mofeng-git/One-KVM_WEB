@@ -10,7 +10,7 @@ The MCP (Model Context Protocol) service lets external AI tools view the KVM scr
 4. Copy the **endpoint** and **API Key**.
 5. Click **Save**.
 
-![MCP settings](../../zh/ui/images/settings-mcp.png)
+![MCP settings](/img/ui/images/settings-mcp.png)
 
 One-KVM generates an API Key when MCP is enabled. **Regenerate Key** invalidates the previous key immediately.
 

@@ -1,1 +1,0 @@
-### IPMI and Redfish Integration

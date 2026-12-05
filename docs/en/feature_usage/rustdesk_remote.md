@@ -8,7 +8,7 @@ To self-host a RustDesk server, deploy the `rustdesk/rustdesk-server-s6:latest` 
 
 Open **Settings → Extensions → Third-party Access → RustDesk Remote Control**.
 
-![RustDesk configuration](../../zh/feature_usage/images/rustdesk_remote-config.png)
+![RustDesk configuration](/img/feature_usage/images/rustdesk_remote-config.png)
 
 | Item | Description | Example/Default |
 | --- | --- | --- |
@@ -20,8 +20,9 @@ Open **Settings → Extensions → Third-party Access → RustDesk Remote Contro
 | Relay server | hbbr address, optional | `hbbr.example.com` |
 | Relay key | Required when the server uses `-k` | `your-relay-key` |
 
-!!! tip "Default ports"
-    If omitted, the ID server uses `21116` and the relay server uses `21117`.
+::: tip Default ports
+If omitted, the ID server uses `21116` and the relay server uses `21117`.
+:::
 
 ### Direct IP
 
@@ -31,8 +32,9 @@ With **Direct IP** mode, the RustDesk client connects to `device-ip:21118` witho
 
 The public server config does not require a password. It is hidden by default and displayed locally in your browser after you click the button.
 
-!!! warning "Usage notice"
-    Public servers are provided for free with no guarantee of availability, stability, latency, or quality. Do not abuse them, generate excessive traffic, attack services, occupy resources in bulk, or use them for illegal activity.
+::: warning Usage notice
+Public servers are provided for free with no guarantee of availability, stability, latency, or quality. Do not abuse them, generate excessive traffic, attack services, occupy resources in bulk, or use them for illegal activity.
+:::
 
 <button type="button" class="md-button md-button--primary" data-public-config="rustdesk">View RustDesk server config</button>
 
@@ -45,21 +47,22 @@ The public server config does not require a password. It is hidden by default an
 5. Copy **Device ID** and **Device Password** from the device info panel.
 6. Connect from the RustDesk client using the ID and password, or use direct IP.
 
-![RustDesk client](../../zh/feature_usage/images/rustdesk_remote-2026-01-28-00-20-27.png)
+![RustDesk client](/img/feature_usage/images/rustdesk_remote-2026-01-28-00-20-27.png)
 
 ## RustDesk Client Features
 
-!!! tip "RustDesk keyboard mode"
-    If the controlled machine runs Linux or Android, set the RustDesk keyboard mode to legacy/traditional for correct input.
+::: tip RustDesk keyboard mode
+If the controlled machine runs Linux or Android, set the RustDesk keyboard mode to legacy/traditional for correct input.
 
-    ![rustdesk_remote-2026-01-31-01-20-14](../../zh/feature_usage/images/rustdesk_remote-2026-01-31-01-20-14.png)
+![rustdesk_remote-2026-01-31-01-20-14](/img/feature_usage/images/rustdesk_remote-2026-01-31-01-20-14.png)
+:::
 
 Audio streaming (with an audio capture device configured) and video quality adjustment are supported. The video codec is selected in the One-KVM plugin; the RustDesk client cannot switch it.
 
 | | |
 | --- | --- |
-| ![rustdesk_remote-2026-01-28-00-22-43](../../zh/feature_usage/images/rustdesk_remote-2026-01-28-00-22-43.png) | ![rustdesk_remote-2026-01-28-00-23-14](../../zh/feature_usage/images/rustdesk_remote-2026-01-28-00-23-14.png) |
+| ![rustdesk_remote-2026-01-28-00-22-43](/img/feature_usage/images/rustdesk_remote-2026-01-28-00-22-43.png) | ![rustdesk_remote-2026-01-28-00-23-14](/img/feature_usage/images/rustdesk_remote-2026-01-28-00-23-14.png) |
 
 Relative mouse mode is also supported (One-KVM Rust >= 0.1.3 and RustDesk >= 1.4.5) for Linux and Android targets.
 
-![rustdesk_remote-2026-01-30-16-31-53](../../zh/feature_usage/images/rustdesk_remote-2026-01-30-16-31-53.png)
+![rustdesk_remote-2026-01-30-16-31-53](/img/feature_usage/images/rustdesk_remote-2026-01-30-16-31-53.png)

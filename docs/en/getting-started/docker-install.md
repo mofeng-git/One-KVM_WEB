@@ -63,9 +63,10 @@ docker compose up -d
 
 ## Update the Container
 
-!!! warning "Check data persistence before updating"
-    Before removing the old container, make sure `./one-kvm-data:/etc/one-kvm` or another equivalent
-    data directory is mounted. Data that is not persisted may be lost when the container is removed.
+::: warning Check data persistence before updating
+Before removing the old container, make sure `./one-kvm-data:/etc/one-kvm` or another equivalent
+data directory is mounted. Data that is not persisted may be lost when the container is removed.
+:::
 
 If you started the container with `docker run`:
 
@@ -92,9 +93,10 @@ consistent in the update commands.
 
 Open a browser and visit `http://<device-ip>:8080`
 
-!!! tip "First-time Access"
-    On the first visit, the system will guide you through the initial setup, including creating
-    the administrator account.
+::: tip First-time Access
+On the first visit, the system will guide you through the initial setup, including creating
+the administrator account.
+:::
 
 ### OTG Notes
 
@@ -158,4 +160,4 @@ echo "device" > /sys/devices/platform/soc/*/usb_role/*/role
   `HTTP_PORT` / `HTTPS_PORT` are unset, the ports come from the values saved in the web UI
   configuration.
 
-[Next: User Interface :material-arrow-right:](../ui/onboarding.md){ .md-button }
+<a class="md-button" href="/en/ui/onboarding">Next: User Interface →</a>

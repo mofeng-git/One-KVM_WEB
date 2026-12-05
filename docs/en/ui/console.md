@@ -4,7 +4,7 @@ The Console provides live video, audio, keyboard/mouse, power, and virtual media
 
 ## Login
 
-![Console login](../../zh/ui/images/console-login.png)
+![Console login](/img/ui/images/console-login.png)
 
 Enter the username and password. If 2FA is enabled, enter the 6-digit authenticator code as well.
 
@@ -12,7 +12,7 @@ Enter the username and password. If 2FA is enabled, enter the 6-digit authentica
 
 From top to bottom, the Console contains the status cards, toolbar, video area, and key status bar.
 
-![Console overview](../../zh/ui/images/console-overview.png)
+![Console overview](/img/ui/images/console-overview.png)
 
 The top status cards show:
 
@@ -26,13 +26,13 @@ Hover or click a status card for details.
 
 ## Toolbar
 
-![Console toolbar](../../zh/ui/images/console-toolbar.png)
+![Console toolbar](/img/ui/images/console-toolbar.png)
 
 Common actions are on the left; display and helper tools are on the right. Some buttons can be hidden under **Settings → Software → Appearance → Feature visibility**.
 
 ### Video Configuration
 
-![Video configuration](../../zh/ui/images/console-video-config.png)
+![Video configuration](/img/ui/images/console-video-config.png)
 
 - **Video mode**: MJPEG / HTTP or WebRTC.
   - **MJPEG / HTTP**: broad compatibility, higher bandwidth.
@@ -43,13 +43,13 @@ Common actions are on the left; display and helper tools are on the right. Some 
 
 ### Audio
 
-![Audio status](../../zh/ui/images/console-audio-status.png)
+![Audio status](/img/ui/images/console-audio-status.png)
 
 The card shows playback state, capture device, and quality. When the USB microphone (UAC) is enabled, microphone transfer status is also shown.
 
 ### Mouse and Keyboard
 
-![Mouse and keyboard configuration](../../zh/ui/images/console-hid-config.png)
+![Mouse and keyboard configuration](/img/ui/images/console-hid-config.png)
 
 - **Positioning mode**: absolute or relative.
   - **Absolute**: pointer position maps directly to the target screen; recommended for Windows desktops.
@@ -61,7 +61,7 @@ The card shows playback state, capture device, and quality. When the USB microph
 
 ### Virtual Media
 
-![Virtual media](../../zh/ui/images/console-virtual-media.png)
+![Virtual media](/img/ui/images/console-virtual-media.png)
 
 The dialog has **ISO/IMG mount** and **Virtual USB drive** tabs:
 
@@ -72,19 +72,19 @@ The dialog has **ISO/IMG mount** and **Virtual USB drive** tabs:
 
 ### Power
 
-![Power control](../../zh/ui/images/console-power.png)
+![Power control](/img/ui/images/console-power.png)
 
 With ATX configured, use short power press, long power press (force off), and reset, and view power/HDD state. Without ATX, Wake-on-LAN remains available: enter a MAC address or choose a recent address and send a magic packet.
 
 ### Paste Text
 
-![Paste text](../../zh/ui/images/console-paste-text.png)
+![Paste text](/img/ui/images/console-paste-text.png)
 
 Type text into the target through the keyboard. Press `Ctrl+Enter` to send. Characters that cannot be typed with the current layout are reported. Click **Stop** to cancel.
 
 ### AirFerry
 
-![AirFerry](../../zh/ui/images/console-airferry.png)
+![AirFerry](/img/ui/images/console-airferry.png)
 
 AirFerry receives files from QR codes in the native MJPEG capture stream:
 
@@ -95,13 +95,13 @@ AirFerry receives files from QR codes in the native MJPEG capture stream:
 
 ### Virtual Keyboard
 
-![Virtual keyboard](../../zh/ui/images/console-virtual-keyboard.png)
+![Virtual keyboard](/img/ui/images/console-virtual-keyboard.png)
 
 The on-screen keyboard offers floating, Windows, Linux, Mac, and Android layouts. Click **Hide** to close it.
 
 ### Shortcuts
 
-![Shortcuts](../../zh/ui/images/console-shortcuts.png)
+![Shortcuts](/img/ui/images/console-shortcuts.png)
 
 Built-in shortcuts include:
 

@@ -6,7 +6,7 @@ EasyTier is provided as a plugin and adds P2P VPN networking so One-KVM can join
 
 Open **Settings → Extensions → Remote Access → EasyTier**.
 
-![EasyTier configuration](../../zh/feature_usage/images/easytier_mesh-config.png)
+![EasyTier configuration](/img/feature_usage/images/easytier_mesh-config.png)
 
 Two configuration modes are available:
 
@@ -24,8 +24,9 @@ Two configuration modes are available:
 
 The public peer config does not require a password. It is hidden by default and shown locally after you click the button.
 
-!!! warning "Usage notice"
-    Public peers are provided for free with no guarantee of availability, stability, latency, or quality. Do not abuse them, generate excessive traffic, attack services, occupy resources in bulk, or use them for illegal activity.
+::: warning Usage notice
+Public peers are provided for free with no guarantee of availability, stability, latency, or quality. Do not abuse them, generate excessive traffic, attack services, occupy resources in bulk, or use them for illegal activity.
+:::
 
 <button type="button" class="md-button md-button--primary" data-public-config="easytier">View EasyTier public peer config</button>
 

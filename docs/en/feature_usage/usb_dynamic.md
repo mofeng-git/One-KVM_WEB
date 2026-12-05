@@ -6,7 +6,7 @@ This page applies to **USB OTG** and **CH9329 + OTG**. Pure **CH9329** provides 
 
 ## Driver and Device
 
-![HID settings](../../zh/ui/images/settings-hid.png)
+![HID settings](/img/ui/images/settings-hid.png)
 
 - **USB OTG**: select a UDC; OTG provides keyboard/mouse and other USB functions.
 - **CH9329 + OTG**: CH9329 handles keyboard/mouse; OTG handles MSD, USB network, and USB microphone. Select the serial port, baud rate, and UDC.
@@ -29,8 +29,9 @@ With an OTG-based driver, combine:
 - **Virtual media (MSD)**: expose USB storage and configure the MSD directory, Flash name, and CD-ROM name.
 - **USB network bridge**: NCM, ECM, or RNDIS with a bridge interface, connecting the target to a wired network over USB.
 
-!!! note "At least one HID function"
-    With an OTG driver, MSD alone without keyboard or mouse is not allowed. Enable at least the standard keyboard, relative mouse, or absolute mouse before saving.
+::: info At least one HID function
+With an OTG driver, MSD alone without keyboard or mouse is not allowed. Enable at least the standard keyboard, relative mouse, or absolute mouse before saving.
+:::
 
 ## Advanced Device Identity
 
@@ -44,5 +45,6 @@ Expand **Advanced device identity** to change VID, PID, manufacturer, product na
 4. Fill in the MSD directory, device names, network driver mode, and bridge interface as needed.
 5. Click **Save**.
 
-!!! warning "USB re-enumeration"
-    Changing HID functions, MSD, USB network, or descriptors reconnects the USB device. If the controller cannot support the combination, the page reports failure and restores the previous configuration.
+::: warning USB re-enumeration
+Changing HID functions, MSD, USB network, or descriptors reconnects the USB device. If the controller cannot support the combination, the page reports failure and restores the previous configuration.
+:::

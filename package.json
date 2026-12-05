@@ -1,0 +1,16 @@
+{
+  "name": "one-kvm-docs-vitepress",
+  "private": true,
+  "type": "module",
+  "version": "1.0.0",
+  "description": "One-KVM Rust documentation built with VitePress",
+  "scripts": {
+    "dev": "vitepress dev docs --host 0.0.0.0",
+    "build": "vitepress build docs",
+    "preview": "vitepress preview docs --host 0.0.0.0"
+  },
+  "devDependencies": {
+    "vitepress": "^1.6.4",
+    "vitepress-plugin-tabs": "^0.9.1"
+  }
+}
