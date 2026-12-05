@@ -70,3 +70,14 @@ features:
     <span class="sponsor-card__desc">远程电脑、消费级GPU服务器、独服物理机，全自动在线交付。</span>
   </a>
 </div>
+
+## 赞助
+
+如果您觉得 One-KVM 对您有所帮助，欢迎赞助我们。
+
+<p class="sponsor-action">
+  <a class="sponsor-button" href="https://afdian.com/a/silentwind" target="_blank" rel="noreferrer">
+    <img class="sponsor-button__icon" src="/img/afdian.svg" alt="" width="20" height="20" />
+    爱发电赞助
+  </a>
+</p>

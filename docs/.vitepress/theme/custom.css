@@ -225,6 +225,42 @@
   line-height: 1.6;
 }
 
+/* Afdian sponsor button on the home page. */
+.sponsor-action {
+  margin: 1.25rem 0;
+}
+
+.vp-doc a.sponsor-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  padding: 0.65rem 1.2rem;
+  border-radius: 999px;
+  background: #946ce6;
+  color: #fff;
+  font-weight: 600;
+  line-height: 1.2;
+  text-decoration: none;
+  transition:
+    background-color 0.2s,
+    box-shadow 0.2s,
+    transform 0.2s;
+}
+
+.vp-doc a.sponsor-button:hover {
+  background: #7d51d9;
+  color: #fff;
+  text-decoration: none;
+  box-shadow: 0 8px 20px rgba(148, 108, 230, 0.32);
+  transform: translateY(-1px);
+}
+
+.sponsor-button__icon {
+  width: 20px;
+  height: 20px;
+  flex: none;
+}
+
 /* A little breathing room for home-page content below the features. */
 .VPHome .vp-doc.container {
   padding-top: 8px;

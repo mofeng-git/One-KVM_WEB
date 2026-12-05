@@ -70,3 +70,14 @@ features:
     <span class="sponsor-card__desc">Remote desktops, consumer GPU servers, and dedicated physical servers with fully automated online delivery.</span>
   </a>
 </div>
+
+## Sponsor
+
+If you find One-KVM helpful, your sponsorship is welcome.
+
+<p class="sponsor-action">
+  <a class="sponsor-button" href="https://afdian.com/a/silentwind" target="_blank" rel="noreferrer">
+    <img class="sponsor-button__icon" src="/img/afdian.svg" alt="" width="20" height="20" />
+    Sponsor on Afdian
+  </a>
+</p>

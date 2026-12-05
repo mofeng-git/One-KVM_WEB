@@ -1,6 +1,8 @@
 # 其他镜像
 
-## 官方镜像
+## 官方提供镜像
+
+整合包可自行从网盘下载。
 
 **Orange Pi Zero**
 
@@ -13,5 +15,7 @@
 ![写入镜像](/img/integration/images/seeve-rk3399-install.png)
 
 ## 社区镜像
+
+由社区维护构建。
 
 https://github.com/OpenNexusCN/one-kvm-build/releases
